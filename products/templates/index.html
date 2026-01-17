@@ -1,0 +1,152 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="{% static 'index.js' %}" defer></script>
+    <link rel="stylesheet" href=" {% static 'css/style.css' %} " />
+  </head>
+  <body>
+    <p class="first">The Dessert Den.</p>
+    <header>
+      <div class="header-text">
+        <p>bake, share, repeat!</p>
+        <h1>
+          Life is short, eat dessert first! At The Dessert Den, we're passionate
+          about serving up sweet treats that make you feel happy and loved.
+        </h1>
+      </div>
+      <div class="header-image"></div>
+    </header>
+
+    <h1>Desserts</h1>
+    <marquee class="marquee" behavior="alternate" width="70%" direction="right"
+      >The Dessert Den. Bake, Share, Repeat.</marquee
+    >
+
+    <div class="main">
+      <div class="desserts">
+        <ul class="products-ul">
+          {% for product in products %}
+          <li>
+            <img src=" {{ product.image.url }} " />
+            <span class="p-span">
+              <p id="desc" class="desc">{{ product.description }}</p>
+              <p class="p-name">{{ product.name }}</p>
+              <span class="buy-span">
+                <p id="p-price" class="p-price">${{ product.price }}</p>
+
+                <button
+                  id="buy"
+                  class="add-to-cart"
+                  data-id="{{ product.id }}"
+                  data-name="{{ product.name }}"
+                  data-price="{{ product.price }}"
+                >
+                  Buy here
+                </button>
+              </span>
+            </span>
+          </li>
+          {% endfor %}
+        </ul>
+
+        <ul id="list-box"></ul>
+      </div>
+
+      <div class="cart">
+        <h3>Your Cart (<span>0</span>)</h3>
+        <div id="empty-cart" class="empty-cart">
+          <img src="{% static 'images/empty-cart.svg' %}" alt="" />
+          <p>Your added items will apply here.</p>
+        </div>
+        <div class="filled">
+          <ul id="filled-ul"></ul>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div class="footer-info">
+        <p>The Dessert Den.</p>
+
+        <div class="label">
+          <div>
+            <label for="">Phone no:</label>
+            <a href="#">07086769874</a>
+          </div>
+
+          <div>
+            <label for="">Email:</label>
+            <a href="#">henrykachi24@gmail.com</a>
+          </div>
+        </div>
+        <div class="social">
+          <ul>
+            <li>
+              <a href=""
+                ><img
+                  src="{% static 'images/facebook.png' %}"
+                  alt="facebook logo"
+              /></a>
+            </li>
+            <li>
+              <a href=""
+                ><img
+                  src="{% static 'images/instagram.jpeg' %}"
+                  alt="instagram logo"
+              /></a>
+            </li>
+            <li>
+              <a href=""
+                ><img
+                  src="{% static 'images/whatsapp.jpeg' %}"
+                  alt="whatsapp logo"
+              /></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="extra-links">
+        <ul>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+        </ul>
+      </div>
+
+      <div class="extra-links">
+        <ul>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+        </ul>
+      </div>
+
+      <div class="extra-links">
+        <ul>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+          <li><a href="#">lorem ipsum</a></li>
+        </ul>
+      </div>
+    </footer>
+
+
+    <!-- <script>
+      const csrfToken = "{{ csrf_token }}";
+    </script> -->
+  </body>
+</html>

@@ -1,0 +1,266 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: fit-content;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: oblique;
+    color: white;
+}
+
+header {
+    width: 100%;
+    height: 65vh;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+}
+
+.header-text {
+    width: 50%;
+    height: 70%;
+    align-self: center;
+    margin-left: 1rem;
+}
+
+.header-text p {
+    padding: .5rem;
+    width: fit-content;
+    border-radius: 1rem;
+    background-color: rgb(185, 62, 62);
+    color: white;
+}
+
+.header-text h1 {
+    margin-top: 1rem;
+    font-size: 3vw;
+    padding-bottom: 1.5rem;
+}
+
+.header-image {
+    width: 40%;
+    height: 90%;
+    background-image: url("../Images/pexels-media-291528.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    align-self: center;
+    border-bottom-left-radius: 3rem;
+    border-top-left-radius: 3rem;
+}
+
+.first {
+    font-size: 2rem;
+}
+
+/* h1 {
+    font-size: 3rem;
+    text-transform: capitalize;
+} */
+
+.marquee {
+    width: 70%;
+    height: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.main {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+
+.desserts {
+    width: 67%;
+    height: fit-content;
+}
+
+.products-ul {
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 12rem);
+    gap: .6rem;
+    justify-content: center;
+}
+
+.products-ul li {
+    width: 12rem;
+    height: 17rem;
+    list-style: none;
+    border-radius: 1rem;
+    justify-content: center;
+    position: relative;
+}
+
+.products-ul li:hover {
+    border: .1rem brown solid;
+}
+
+.products-ul li img {
+    width: 100%;
+    height: 62%;
+    border-radius: 1rem;
+}
+
+.p-span {
+    width: 100%;
+    height: 30%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding-left: .2rem;
+}
+
+.desc {
+    color: gray;
+    font-size: .9rem;
+}
+
+.p-name {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.buy-span {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 .5rem;
+    margin-bottom: .5rem;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.buy-span button {
+    border: none;
+    outline: none;
+    border-radius: .5rem;
+    font-size: 1rem;
+    background-color: brown;
+    padding: 0 .2rem;
+    color: white;
+    cursor: pointer;
+}
+
+.p-price {
+    color: brown;
+}
+
+.cart {
+    width: 30%;
+    height: fit-content;
+    background-color: rgb(243, 242, 242);
+    padding: 1rem;
+}
+
+.cart h3 {
+    color: brown;
+    margin-bottom: 1rem;
+}
+
+.filled {
+    width: 100%;
+    height: fit-content;
+    display: none;
+}
+
+.filled ul li {
+    width: 100%;
+    height: 3rem;
+    background-color: black;
+}
+
+.empty-cart {
+    width: 100%;
+    margin-top: 2rem;
+    display: grid;
+    place-items: center;
+}
+
+
+.empty-cart p {
+    font-size: 1.3rem;
+    color:  brown;
+}
+
+
+footer {
+    width: 100%;
+    height: fit-content;
+    background-color: rgb(43, 41, 41);
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    margin-top: 3rem;
+}
+
+.footer-info {
+    width: 45%;
+    height: 74%;
+}
+
+.footer-info p {
+    color: white;
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.social {
+    display: flex;
+    width: 30%;
+    height: 13%;
+    margin-top: 1rem;
+}
+
+.social ul {
+    display: flex;
+    list-style: none;
+}
+
+.social a img{
+    max-width: 60%;
+    border-radius: 2rem;
+}
+
+.label {
+    width: 50%;
+    color: white;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+
+.label a {
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+.extra-links {
+    width: 15%;
+    height: 55%;
+    margin-top: 7rem;
+}
+
+ .extra-links ul li{
+    margin-top: .5rem;
+    list-style: none;
+}
+
+.extra-links a{
+    font-size: 1rem;
+    text-transform: capitalize;
+    font-weight: 600;
+    color: rgb(172, 171, 171);
+    text-decoration: none;
+}
